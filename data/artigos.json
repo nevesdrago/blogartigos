@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "title": "Entendendo Server Components no Next.js",
+        "author": "Lucas Mendes",
+        "date": "10/12/2026",
+        "description": "Saiba como os Server Components funcionam no App Router e por que reduzem o JavaScript enviado ao navegador.",
+        "content": "No App Router do Next.js, os componentes são Server Components por padrão. Isso significa que eles são executados diretamente no servidor e entregam o HTML pronto para o navegador, sem enviar código desnecessário ao cliente. Na prática, você pode buscar dados de forma assíncrona dentro da própria página, sem depender de useEffect ou estados de carregamento manuais. Quando uma parte da interface precisa de interatividade — como um botão de menu ou um formulário controlado —, basta isolar esse trecho em um componente filho com a diretiva 'use client', mantendo o restante da página leve e rápido.",
+        "imagem": "https://placehold.co/300x200?text=Server+Components"
+    },
+    {
+        "id": 2,
+        "title": "SSG vs SSR: qual estratégia de renderização escolher?",
+        "author": "Mariana Costa",
+        "date": "14/12/2026",
+        "description": "Compare geração estática e renderização no servidor para decidir o melhor modelo para cada rota do projeto.",
+        "content": "Escolher entre geração estática (SSG) e renderização no servidor a cada requisição (SSR) depende da frequência com que os dados mudam. Em blogs, portfólios e páginas de documentação cujo conteúdo raramente se altera, a geração estática com generateStaticParams oferece carregamento muito rápido, porque o HTML já sai pronto durante o build. Já em painéis, listagens de preços ou feeds que precisam refletir alterações em tempo real, a renderização dinâmica no servidor garante que o visitante receba sempre os dados mais recentes, ainda que exija mais processamento a cada acesso.",
+        "imagem": "https://placehold.co/300x200?text=SSG+vs+SSR"
+    },
+    {
+        "id": 3,
+        "title": "SEO dinâmico com generateMetadata na prática",
+        "author": "Rafael Oliveira",
+        "date": "19/12/2026",
+        "description": "Veja como definir títulos e descrições únicos por rota para melhorar a indexação de blogs e catálogos.",
+        "content": "Ter apenas metadados fixos no layout principal faz com que todas as páginas de um site apareçam com o mesmo título e a mesma descrição nos buscadores e em prévias de links. Com a função generateMetadata em rotas dinâmicas, o Next.js consulta os dados do artigo específico no servidor antes de montar o cabeçalho da resposta HTTP. Assim, cada URL gera suas próprias tags title e meta description direto no HTML inicial, facilitando tanto a leitura por motores de busca quanto a navegação do usuário entre várias abas abertas.",
+        "imagem": "https://placehold.co/300x200?text=SEO+Dinamico"
+    },
+    {
+        "id": 4,
+        "title": "Por que usar slugs amigáveis em rotas dinâmicas",
+        "author": "Camila Ferreira",
+        "date": "23/12/2026",
+        "description": "Entenda como transformar títulos em URLs legíveis com slugify e por que isso melhora a experiência e o SEO.",
+        "content": "Trocar endereços numéricos como /artigos/4 por URLs descritivas torna o link mais fácil de ler, compartilhar e indexar. Bibliotecas como slugify ajudam a padronizar esse processo convertendo títulos em textos seguros para a web: em letras minúsculas, sem acentos, sem pontuação e com hífens no lugar dos espaços. Além de gerar o mesmo identificador na listagem e na rota interna, é importante garantir que cada artigo tenha um título único e chamar notFound() sempre que alguém acessar um slug inexistente, devolvendo um status 404 real.",
+        "imagem": "https://placehold.co/300x200?text=Slugs+e+Rotas"
+    }
+]
